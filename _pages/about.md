@@ -9,7 +9,7 @@ redirect_from:
 
 Welcome! I am a PhD candidate at the Boston University School of Public Health and a graduate fellow at the VA Boston Healthcare System.
 
-I study how reforms to health care payment and delivery shape provider behavior, including clinician practice patterns and labor supply. My current research focuses on provider networks, low-value care, and telehealth. 
+I study how reforms to health care payment and delivery shape provider behavior, including clinician practice patterns and labor supply. 
 
 I apply quasi-experimental methods and quality measurement to large-scale data, including Medicare claims, Veterans Health Administration administrative records, and electronic health records. 
 
