@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-Welcome! I am a PhD candidate at the Boston University School of Public Health and a graduate research assistant at the VA Boston Healthcare System. I study the effects of health care payment and delivery on health care use, spending, and quality. I use econometric methods and data sources including health insurance claims, administrative records, and surveys. Before beginning doctoral training, I worked in global health policy and management and practiced as a nurse in internal medicine. I hold an MPH in health policy and management, a BS in nursing, and a BA in philosophy in South Korea.
+Welcome to my website! I am a PhD candidate at the Boston University School of Public Health and a graduate research assistant at the VA Boston Healthcare System. I study the effects of health care payment and delivery on health care use, spending, and quality. I use econometric methods and data sources including health insurance claims, administrative records, and surveys. Before beginning doctoral training, I worked in global health policy and management and practiced as a nurse in internal medicine. I hold an MPH in health policy and management, a BS in nursing, and a BA in philosophy in South Korea.
 
 <h2 id="education">Education</h2>
 
