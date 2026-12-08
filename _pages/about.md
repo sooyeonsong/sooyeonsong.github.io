@@ -78,9 +78,7 @@ Welcome! I am a PhD candidate at the Boston University School of Public Health a
 <p class="teaching-row"><span><strong>Guest Lecturer</strong>, Hanyang University</span><span class="teaching-date">Fall 2019</span></p>
 <p class="teaching-row"><span><strong>Guest Lecturer</strong>, Korea Human Resource Development Institute for Health &amp; Welfare (Highest rated in the semester)</span><span class="teaching-date">2019</span></p>
 <p class="teaching-row"><span><strong>Guest Lecturer</strong>, Yonsei University</span><span class="teaching-date">Fall 2018</span></p>
-<p class="teaching-row"><span><strong>Guest Lecturer</strong>, Korea Human Resource Development Institute for Health &amp; Welfare</span><span class="teaching-date">2018</span></p>
 <p class="teaching-row"><span><strong>Guest Lecturer</strong>, Ewha Womans University</span><span class="teaching-date">2018</span></p>
-<p class="teaching-row"><span><strong>Guest Lecturer</strong>, Hanyang Cyber University</span><span class="teaching-date">Spring 2018</span></p>
 </div>
 
 <h2 id="service">Professional Service</h2>
