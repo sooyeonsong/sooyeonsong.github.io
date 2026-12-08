@@ -75,12 +75,12 @@ Welcome! I am a PhD candidate at the Boston University School of Public Health a
 
 <div class="pub-list teaching-section" markdown="0">
 <h3 class="teaching-group">Other Institutions (South Korea)</h3>
-<p class="teaching-row"><span><strong>Guest Lecturer</strong>, Hanyang University, Global Public Health</span><span class="teaching-date">Fall 2019</span></p>
-<p class="teaching-row"><span><strong>Guest Lecturer</strong>, Korea Human Resource Development Institute for Health &amp; Welfare, Introduction to Global Health (Highest rated in the semester)</span><span class="teaching-date">2019</span></p>
-<p class="teaching-row"><span><strong>Guest Lecturer</strong>, Yonsei University, Current Issues and Agendas in Global Health Security Agenda</span><span class="teaching-date">Fall 2018</span></p>
-<p class="teaching-row"><span><strong>Guest Lecturer</strong>, Korea Human Resource Development Institute for Health &amp; Welfare, Advanced Global Health</span><span class="teaching-date">2018</span></p>
-<p class="teaching-row"><span><strong>Guest Lecturer</strong>, Ewha Womans University, Global Health Training</span><span class="teaching-date">2018</span></p>
-<p class="teaching-row"><span><strong>Guest Lecturer</strong>, Hanyang Cyber University, Introduction to Public Health</span><span class="teaching-date">Spring 2018</span></p>
+<p class="teaching-row"><span><strong>Guest Lecturer</strong>, Hanyang University</span><span class="teaching-date">Fall 2019</span></p>
+<p class="teaching-row"><span><strong>Guest Lecturer</strong>, Korea Human Resource Development Institute for Health &amp; Welfare (Highest rated in the semester)</span><span class="teaching-date">2019</span></p>
+<p class="teaching-row"><span><strong>Guest Lecturer</strong>, Yonsei University</span><span class="teaching-date">Fall 2018</span></p>
+<p class="teaching-row"><span><strong>Guest Lecturer</strong>, Korea Human Resource Development Institute for Health &amp; Welfare</span><span class="teaching-date">2018</span></p>
+<p class="teaching-row"><span><strong>Guest Lecturer</strong>, Ewha Womans University</span><span class="teaching-date">2018</span></p>
+<p class="teaching-row"><span><strong>Guest Lecturer</strong>, Hanyang Cyber University</span><span class="teaching-date">Spring 2018</span></p>
 </div>
 
 <h2 id="service">Professional Service</h2>
