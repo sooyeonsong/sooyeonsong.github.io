@@ -30,10 +30,10 @@ Welcome! I am a PhD candidate at the Boston University School of Public Health a
 <h2 id="experience">Research and Professional Employment</h2>
 
 <div class="pub-list" markdown="0">
-<p><span class="ed-row"><strong>Graduate Research Assistant</strong><span class="ed-year">Sep 2021-Present</span></span><a href="https://www.peprec.research.va.gov/PEPRECRESEARCH/index.asp">Partnered Evidence-Based Policy Resource Center</a>, VA Boston Healthcare System<br>US Department of Veterans Affairs, Boston, MA</p>
-<p><span class="ed-row"><strong>Health Specialist</strong><span class="ed-year">Jun 2017-Feb 2021</span></span>Global Disease Eradication Fund Department<br><a href="https://www.koica.go.kr/sites/koica_en/index.do">Korea International Cooperation Agency</a>, Seongnam, South Korea</p>
-<p><span class="ed-row"><strong>Research Assistant</strong><span class="ed-year">Sep 2016-Dec 2016</span></span>Quality and Safety Unit, <a href="https://www.who.int/teams/integrated-health-services/about" target="_blank" rel="noopener">Integrated Health Services Department</a><br>World Health Organization, Geneva, Switzerland</p>
-<p><span class="ed-row"><strong>Registered Nurse</strong><span class="ed-year">Sep 2014-Sep 2016</span></span>Internal Medicine &amp; Rehabilitation Medicine<br><a href="https://www.snuh.org/global/en/main.do">Seoul National University Hospital</a>, South Korea</p>
+<p><span class="ed-row"><strong>Graduate Research Assistant</strong><span class="ed-year">Sep 2021-Present</span></span><a href="https://www.peprec.research.va.gov/PEPRECRESEARCH/index.asp">Partnered Evidence-Based Policy Resource Center</a>, VA Boston Healthcare System<span class="ed-row"><span>US Department of Veterans Affairs</span><span class="ed-year">Boston, MA</span></span></p>
+<p><span class="ed-row"><strong>Health Specialist</strong><span class="ed-year">Jun 2017-Feb 2021</span></span>Global Disease Eradication Fund Department<span class="ed-row"><span><a href="https://www.koica.go.kr/sites/koica_en/index.do">Korea International Cooperation Agency</a></span><span class="ed-year">Seongnam, South Korea</span></span></p>
+<p><span class="ed-row"><strong>Research Assistant</strong><span class="ed-year">Sep 2016-Dec 2016</span></span>Quality and Safety Unit, <a href="https://www.who.int/teams/integrated-health-services/about" target="_blank" rel="noopener">Integrated Health Services Department</a><span class="ed-row"><span>World Health Organization</span><span class="ed-year">Geneva, Switzerland</span></span></p>
+<p><span class="ed-row"><strong>Registered Nurse</strong><span class="ed-year">Sep 2014-Sep 2016</span></span>Internal Medicine &amp; Rehabilitation Medicine<span class="ed-row"><span><a href="https://www.snuh.org/global/en/main.do">Seoul National University Hospital</a></span><span class="ed-year">South Korea</span></span></p>
 </div>
 
 <h2 id="grants">Research Grants</h2>
