@@ -68,7 +68,7 @@ Welcome! I am a PhD candidate at the Boston University School of Public Health a
 
 <div class="pub-list teaching-section" markdown="0">
 <h3 class="teaching-group">Boston University</h3>
-<p class="teaching-row"><span><strong>Teaching Assistant</strong><br>Health Economics (PM 833)<br>In-class group discussions, student presentation evaluation, and office hours for 20+ master's students</span><span class="teaching-date">Fall 2023</span></p>
+<p class="teaching-row"><span><strong>Teaching Assistant</strong><br>Health Economics (PM 833)</span><span class="teaching-date">Fall 2023</span></p>
 <p class="teaching-row"><span><strong>Guest Lecturer</strong>, Digital Disruption in Health (PM 804)</span><span class="teaching-date">Fall 2025</span></p>
 <p class="teaching-row"><span><strong>Guest Lecturer</strong>, Advanced Quantitative Methods for Health and Social Policy Research (PM 822)</span><span class="teaching-date">Spring 2025</span></p>
 </div>
@@ -76,7 +76,7 @@ Welcome! I am a PhD candidate at the Boston University School of Public Health a
 <div class="pub-list teaching-section" markdown="0">
 <h3 class="teaching-group">Other Institutions (South Korea)</h3>
 <p class="teaching-row"><span><strong>Guest Lecturer</strong>, Hanyang University</span><span class="teaching-date">Fall 2019</span></p>
-<p class="teaching-row"><span><strong>Guest Lecturer</strong>, Korea Human Resource Development Institute for Health &amp; Welfare (Highest rated in the semester)</span><span class="teaching-date">2019</span></p>
+<p class="teaching-row"><span><strong>Guest Lecturer</strong>, Korea Human Resource Development Institute for Health &amp; Welfare (<strong>Highest rated in the semester</strong>)</span><span class="teaching-date">2019</span></p>
 <p class="teaching-row"><span><strong>Guest Lecturer</strong>, Yonsei University</span><span class="teaching-date">Fall 2018</span></p>
 <p class="teaching-row"><span><strong>Guest Lecturer</strong>, Korea Human Resource Development Institute for Health &amp; Welfare</span><span class="teaching-date">2018</span></p>
 <p class="teaching-row"><span><strong>Guest Lecturer</strong>, Ewha Womans University</span><span class="teaching-date">2018</span></p>
