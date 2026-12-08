@@ -3,9 +3,9 @@
 # These links point to anchors on the front page (single-page layout),
 # so clicking a menu item scrolls to that section.
 main:
-  - title: "Research"
+  - title: "Publications"
     url: /#publications
-  - title: "Grant"
+  - title: "Grants"
     url: /#grants
   - title: "Teaching"
     url: /#teaching
