@@ -46,15 +46,15 @@ Welcome! I am a PhD candidate at the Boston University School of Public Health a
 <h2 id="awards">Awards and Honors</h2>
 
 <div class="pub-list" markdown="0">
-<p>Boston University Women's Council Award, 2023</p>
-<p>Principal Candidate, Fulbright Graduate Scholarship, 2020</p>
-<p>Student Paper Award, Korea Health Panel (Korean equivalent of MEPS) Conference, 2015</p>
-<p>Dr. Lee Fellowship, Korea Foundation for International Healthcare, 2015</p>
-<p>Winning Team, SAS &amp; Health Insurance Review and Assessment Service (Korean equivalent of CMS) Competition, 2014</p>
-<p>Dean's Leadership List, Seoul National University, 2013</p>
+<p class="teaching-row"><span>Boston University Women's Council Award</span><span class="teaching-date">2023</span></p>
+<p class="teaching-row"><span>Principal Candidate, Fulbright Graduate Scholarship</span><span class="teaching-date">2020</span></p>
+<p class="teaching-row"><span>Student Paper Award, Korea Health Panel (Korean equivalent of MEPS) Conference</span><span class="teaching-date">2015</span></p>
+<p class="teaching-row"><span>Dr. Lee Fellowship, Korea Foundation for International Healthcare</span><span class="teaching-date">2015</span></p>
+<p class="teaching-row"><span>Winning Team, SAS &amp; Health Insurance Review and Assessment Service (Korean equivalent of CMS) Competition</span><span class="teaching-date">2014</span></p>
+<p class="teaching-row"><span>Dean's Leadership List, Seoul National University</span><span class="teaching-date">2013</span></p>
 </div>
 
-<h2 id="presentations">Peer-Reviewed Conference Presentations</h2>
+<h2 id="presentations">Presentations</h2>
 
 <div class="pub-list" markdown="0">
 <p><strong>Song S</strong>, Auty S, Yee CA, Chalmers K, Pizer SD. Use of Low-Value Service Measures to Predict Subsequent Population-Based Spending: Implications for Value-Based Network Regulation. Podium presentation, ASHEcon Annual Conference, Minneapolis, MN, 2026. <a class="pub-link" href="https://ashecon.confex.com/ashecon/2026/meetingapp.cgi/Paper/18714" target="_blank" rel="noopener">[Link]</a></p>
@@ -69,7 +69,7 @@ Welcome! I am a PhD candidate at the Boston University School of Public Health a
 
 <div class="pub-list teaching-section" markdown="0">
 <h3 class="teaching-group">Boston University</h3>
-<p><strong>Teaching Assistant</strong>, Fall 2023<br>Health Economics (PM 833)<br>In-class group discussions, student presentation evaluation, and office hours for 20+ master's students</p>
+<p class="teaching-row"><span><strong>Teaching Assistant</strong><br>Health Economics (PM 833)<br>In-class group discussions, student presentation evaluation, and office hours for 20+ master's students</span><span class="teaching-date">Fall 2023</span></p>
 <p class="teaching-row"><span><strong>Guest Lecturer</strong>, Digital Disruption in Health (PM 804)</span><span class="teaching-date">Fall 2025</span></p>
 <p class="teaching-row"><span><strong>Guest Lecturer</strong>, Advanced Quantitative Methods for Health and Social Policy Research (PM 822)</span><span class="teaching-date">Spring 2025</span></p>
 </div>
