@@ -61,7 +61,6 @@ Welcome! I am a PhD candidate at the Boston University School of Public Health a
 <p><strong>Song S</strong>, Nguyen P, Sites EP, Barr K, Greer M, Pizer S, Thorsness R. Developing clinician staffing guidelines in Veterans Health Administration. Poster presentation, AcademyHealth Annual Research Meeting, Minneapolis, MN, 2025. <a class="pub-link" href="https://academyhealth.confex.com/academyhealth/2025arm/meetingapp.cgi/Paper/70262" target="_blank" rel="noopener">[Link]</a></p>
 <p><strong>Song S</strong>, Legler A, Lum J, Pizer S, Yee C. Effects of telehealth provision on primary care provider labor supply. Podium presentation, ASHEcon Annual Conference, San Diego, CA, 2024. <a class="pub-link" href="https://ashecon.confex.com/ashecon/2024/meetingapp.cgi/Paper/15345" target="_blank" rel="noopener">[Link]</a></p>
 <p><strong>Song S</strong>, Pizer S, Lum J, Yee C. Association between telehealth provision and provider labor supply. Podium presentation, AcademyHealth Annual Research Meeting, Seattle, WA, 2023. <a class="pub-link" href="https://academyhealth.confex.com/academyhealth/2023arm/meetingapp.cgi/Paper/60819" target="_blank" rel="noopener">[Link]</a></p>
-<p>Griffith K, Asfaw D, <strong>Song S</strong>, Aswani M. Medicaid expansion was associated with longer wait times for specialty care. Podium presentation, International Health Economics Association Congress, Cape Town, South Africa, 2023. (co-authored presentation)</p>
 <p><strong>Song S</strong>, Palani S, Lum J, Barr K, Pizer S, Yee C. Association between virtual care use and patient satisfaction in primary care among Veterans. Poster presentation, AcademyHealth Annual Research Meeting, Washington, DC, 2022. <a class="pub-link" href="https://academyhealth.confex.com/academyhealth/2022arm/meetingapp.cgi/Paper/52764" target="_blank" rel="noopener">[Link]</a></p>
 </div>
 
@@ -88,8 +87,8 @@ Welcome! I am a PhD candidate at the Boston University School of Public Health a
 
 <div class="pub-list" markdown="0">
 <p><strong>Professional Leadership</strong></p>
-<p><a href="https://academyhealth.org/professional-resources/interest-groups/health-economics-interest-group/page/health-economics-interest-group">AcademyHealth Health Economics Interest Group</a> Advisory Committee, 2024-2026</p>
+<p class="teaching-row"><span><a href="https://academyhealth.org/professional-resources/interest-groups/health-economics-interest-group/page/health-economics-interest-group">AcademyHealth Health Economics Interest Group</a> Advisory Committee</span><span class="teaching-date">2024-2026</span></p>
 <p><strong>Advisory Service</strong></p>
-<p>Technical Expert Panel, Government-wide R&amp;D Fund for Infectious Disease Research, 2019</p>
+<p class="teaching-row"><span>Technical Expert Panel, Government-wide R&amp;D Fund for Infectious Disease Research</span><span class="teaching-date">2019</span></p>
 </div>
 
