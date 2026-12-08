@@ -46,7 +46,10 @@
 
   .ed-row { display: flex; justify-content: space-between; align-items: baseline; gap: 0.4em 1em; flex-wrap: wrap; }
   .ed-row .ed-year { margin-left: auto; text-align: right; font-weight: 400; color: #555; white-space: nowrap; }
-  .page__content h3.teaching-group { font-size: 1.1em; margin: 1.4em 0 0.65em; padding-bottom: 0.3em; border-bottom: 1px solid #ddd; }
+  .page__content h3.teaching-group { font-size: 0.95em; font-weight: 600; margin: 0 0 0.8em; padding: 0; border: 0; }
+  .teaching-section + .teaching-section { margin-top: 2.5em; }
+  .teaching-row { display: grid; grid-template-columns: minmax(0, 1fr) max-content; gap: 1em; align-items: baseline; }
+  .teaching-date { text-align: right; color: #555; white-space: nowrap; }
 
   /* 5. 소제목 (Service / Presentations): 크게 + 이탤릭, 간격 좁게 */
   .pub-list p.pres-group,
