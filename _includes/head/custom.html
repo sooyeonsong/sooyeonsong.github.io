@@ -44,9 +44,9 @@
   /* 3. 항목 리스트 문단 간격 */
   .pub-list p { margin: 0 0 0.9em; }
 
-/* 4. Education 연도 우측 정렬 (float, 빈 줄 없음) */
-  .ed-row { display: block; }
-  .ed-row .ed-year { float: right; font-weight: 400; color: #555; white-space: nowrap; }
+  .ed-row { display: flex; justify-content: space-between; align-items: baseline; gap: 0.4em 1em; flex-wrap: wrap; }
+  .ed-row .ed-year { margin-left: auto; text-align: right; font-weight: 400; color: #555; white-space: nowrap; }
+  .page__content h3.teaching-group { font-size: 1.1em; margin: 1.4em 0 0.65em; padding-bottom: 0.3em; border-bottom: 1px solid #ddd; }
 
   /* 5. 소제목 (Service / Presentations): 크게 + 이탤릭, 간격 좁게 */
   .pub-list p.pres-group,

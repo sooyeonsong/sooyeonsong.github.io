@@ -7,13 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-Welcome! I am a PhD candidate at the Boston University School of Public Health and a graduate research assistant at the VA Boston Healthcare System.
-
-I study the effects of health care payment and delivery on health care use, spending, and quality. I use econometric methods and data sources including health insurance claims, administrative records, and surveys.
-
-My research has been published in health policy and medical journals, including <em>JAMA Network Open</em> and <em>Health Affairs Scholar</em>.
-
-Before beginning doctoral training, I worked in global health policy and management and practiced as a nurse in internal medicine. I hold an MPH in health policy and management, a BS in nursing, and a BA in philosophy in South Korea.
+Welcome! I am a PhD candidate at the Boston University School of Public Health and a graduate research assistant at the VA Boston Healthcare System. I study the effects of health care payment and delivery on health care use, spending, and quality. I use econometric methods and data sources including health insurance claims, administrative records, and surveys. My research has been published in health policy and medical journals, including <em>JAMA Network Open</em> and <em>Health Affairs Scholar</em>. Before beginning doctoral training, I worked in global health policy and management and practiced as a nurse in internal medicine. I hold an MPH in health policy and management, a BS in nursing, and a BA in philosophy in South Korea.
 
 <h2 id="education">Education</h2>
 
@@ -29,51 +23,54 @@ Before beginning doctoral training, I worked in global health policy and managem
 <p>1. <strong>Song S</strong>, Pizer SD, Yee CA, Auty SG. (2026). Geographic variation in low-value orthopedic services among Medicare-enrolled Veterans. <em>JAMA Network Open</em>. <a class="pub-link" href="https://doi.org/10.1001/jamanetworkopen.2026.35454" target="_blank" rel="noopener">[Full paper]</a></p>
 <p>2. <strong>Song S</strong>, Pizer SD, Yee CA. (2026). Telehealth and the work behavior of mental health clinicians. <em>Health Affairs Scholar</em>. <a class="pub-link" href="https://doi.org/10.1093/haschl/qxag070" target="_blank" rel="noopener">[Full paper]</a></p>
 <p>3. Miller KE, Price M, O&#x27;Malley K, <strong>Song S</strong>, Garrido MM. (2025). Home- and community-based service use among Veterans: The national landscape. <em>Journal of the American Geriatrics Society</em>. <a class="pub-link" href="https://doi.org/10.1111/jgs.19492" target="_blank" rel="noopener">[Full paper]</a></p>
-<p>4. <strong>Song S</strong>, Heo J. (2021). Promoting access to health technologies in the post-pandemic era: Gavi, Global Fund, Unitaid, and Access to COVID-19 Tools Accelerator programs. <em>Journal of Appropriate Technology</em>. <a class="pub-link" href="https://doi.org/10.37675/jat.2021.7.2.216" target="_blank" rel="noopener">[Full paper]</a></p>
-<p>5. <strong>Song S</strong>, Kim E, Son S, Lee Y, Chae R, Kim H. (2015). A study of playing-related musculoskeletal disorder symptoms of music college students by major instruments. <em>The Korean Journal of Public Health</em>. <a class="pub-link" href="https://doi.org/10.17262/kjph.2015.09.52.2.17" target="_blank" rel="noopener">[Full paper]</a></p>
+<p>4. <strong>Song S</strong>, Heo J. (2021). Promoting access to health technologies in the post-pandemic era: Gavi, Global Fund, Unitaid, and Access to COVID-19 Tools Accelerator programs. <em>Journal of Appropriate Technology</em>.</p>
+<p>5. <strong>Song S</strong>, Kim E, Son S, Lee Y, Chae R, Kim H. (2015). A study of playing-related musculoskeletal disorder symptoms of music college students by major instruments. <em>The Korean Journal of Public Health</em>.</p>
 </div>
 
 <h2 id="experience">Research and Professional Employment</h2>
 
 <div class="pub-list" markdown="0">
-<p><strong>Graduate Research Assistant</strong>, Sep 2021-Present<br><a href="https://www.peprec.research.va.gov/PEPRECRESEARCH/index.asp">Partnered Evidence-Based Policy Resource Center</a>, VA Boston Healthcare System<br>US Department of Veterans Affairs, Boston, MA</p>
-<p><strong>Health Specialist</strong>, Jun 2017-Feb 2021<br>Global Disease Eradication Fund Department<br><a href="https://www.koica.go.kr/sites/koica_en/index.do">Korea International Cooperation Agency</a>, Seongnam, South Korea</p>
-<p><strong>Research Assistant</strong>, Sep 2016-Dec 2016<br>Quality and Safety Unit, Integrated Health Services Department<br>World Health Organization, Geneva, Switzerland</p>
-<p><strong>Registered Nurse</strong>, Sep 2014-Sep 2016<br>Internal Medicine &amp; Rehabilitation Medicine<br><a href="https://www.snuh.org/global/en/main.do">Seoul National University Hospital</a>, South Korea</p>
+<p><span class="ed-row"><strong>Graduate Research Assistant</strong><span class="ed-year">Sep 2021-Present</span></span><a href="https://www.peprec.research.va.gov/PEPRECRESEARCH/index.asp">Partnered Evidence-Based Policy Resource Center</a>, VA Boston Healthcare System<br>US Department of Veterans Affairs, Boston, MA</p>
+<p><span class="ed-row"><strong>Health Specialist</strong><span class="ed-year">Jun 2017-Feb 2021</span></span>Global Disease Eradication Fund Department<br><a href="https://www.koica.go.kr/sites/koica_en/index.do">Korea International Cooperation Agency</a>, Seongnam, South Korea</p>
+<p><span class="ed-row"><strong>Research Assistant</strong><span class="ed-year">Sep 2016-Dec 2016</span></span>Quality and Safety Unit, <a href="https://www.who.int/teams/integrated-health-services/about" target="_blank" rel="noopener">Integrated Health Services Department</a><br>World Health Organization, Geneva, Switzerland</p>
+<p><span class="ed-row"><strong>Registered Nurse</strong><span class="ed-year">Sep 2014-Sep 2016</span></span>Internal Medicine &amp; Rehabilitation Medicine<br><a href="https://www.snuh.org/global/en/main.do">Seoul National University Hospital</a>, South Korea</p>
 </div>
 
 <h2 id="grants">Research Grants</h2>
 
 <div class="pub-list" markdown="0">
-<p><strong>Boston University Predoctoral Pilot Research Award</strong>, Oct 2025-Mar 2027<br>Measuring Quality and Value of Physician Practices to Improve Selective Contracting<br>Role: Principal Investigator</p>
-<p><strong>Korea Medical Association/Research Institute for Healthcare Policy Thesis Award</strong>, 2015-2016<br>Effects of tiered cost sharing on outpatient and prescription drug use in South Korea<br>Role: Principal Investigator</p>
+<p><span class="ed-row"><strong>Boston University Predoctoral Pilot Research Award</strong><span class="ed-year">Oct 2025-Mar 2027</span></span>Measuring Quality and Value of Physician Practices to Improve Selective Contracting<br>Role: Principal Investigator</p>
+<p><span class="ed-row"><strong>Korea Medical Association/Research Institute for Healthcare Policy Thesis Award</strong><span class="ed-year">2015-2016</span></span>Effects of tiered cost sharing on outpatient and prescription drug use in South Korea<br>Role: Principal Investigator</p>
 </div>
 
 <h2 id="awards">Awards and Honors</h2>
 
 <div class="pub-list" markdown="0">
 <p>Boston University Women's Council Award, 2023</p>
-<p>Principal Candidate, Fulbright Graduate Scholarship (Award not accepted due to COVID-19), 2020</p>
+<p>Principal Candidate, Fulbright Graduate Scholarship, 2020</p>
 <p>Student Paper Award, Korea Health Panel (Korean equivalent of MEPS) Conference, 2015</p>
 <p>Dr. Lee Fellowship, Korea Foundation for International Healthcare, 2015</p>
 <p>Winning Team, SAS &amp; Health Insurance Review and Assessment Service (Korean equivalent of CMS) Competition, 2014</p>
 <p>Dean's Leadership List, Seoul National University, 2013</p>
 </div>
 
-<h2 id="teaching">Teaching</h2>
+<h2 id="teaching">Teaching Experience</h2>
 
 <div class="pub-list" markdown="0">
-<p><strong>Boston University</strong></p>
+<h3 class="teaching-group">Boston University</h3>
 <p><strong>Teaching Assistant</strong>, Fall 2023<br>Health Economics (PM 833)<br>In-class group discussions, student presentation evaluation, and office hours for 20+ master's students</p>
-<p><strong>Guest Lecturer</strong>, Fall 2025<br>Digital Disruption in Health (PM 804)</p>
-<p><strong>Guest Lecturer</strong>, Spring 2025<br>Advanced Quantitative Methods for Health and Social Policy Research (PM 822)</p>
-<p><strong>Other Institutions (South Korea)</strong></p>
-<p><strong>Guest Lecturer</strong>, Hanyang University, Fall 2019<br>Global Public Health</p>
-<p><strong>Guest Lecturer</strong>, Korea Human Resource Development Institute for Health &amp; Welfare, 2019<br>Introduction to Global Health</p>
-<p><strong>Guest Lecturer</strong>, Yonsei University, Fall 2018<br>Current Issues and Agendas in Global Health Security Agenda</p>
-<p><strong>Guest Lecturer</strong>, Korea Human Resource Development Institute for Health &amp; Welfare, 2018<br>Advanced Global Health</p>
-<p><strong>Guest Lecturer</strong>, Ewha Womans University, 2018<br>Global Health Training</p>
-<p><strong>Guest Lecturer</strong>, Hanyang Cyber University, Spring 2018<br>Introduction to Public Health</p>
+<p><strong>Guest Lecturer</strong>, Fall 2025, Digital Disruption in Health (PM 804)</p>
+<p><strong>Guest Lecturer</strong>, Spring 2025, Advanced Quantitative Methods for Health and Social Policy Research (PM 822)</p>
+</div>
+
+<div class="pub-list" markdown="0">
+<h3 class="teaching-group">Other Institutions (South Korea)</h3>
+<p><strong>Guest Lecturer</strong>, Hanyang University, Fall 2019, Global Public Health</p>
+<p><strong>Guest Lecturer</strong>, Korea Human Resource Development Institute for Health &amp; Welfare, 2019, Introduction to Global Health</p>
+<p><strong>Guest Lecturer</strong>, Yonsei University, Fall 2018, Current Issues and Agendas in Global Health Security Agenda</p>
+<p><strong>Guest Lecturer</strong>, Korea Human Resource Development Institute for Health &amp; Welfare, 2018, Advanced Global Health</p>
+<p><strong>Guest Lecturer</strong>, Ewha Womans University, 2018, Global Health Training</p>
+<p><strong>Guest Lecturer</strong>, Hanyang Cyber University, Spring 2018, Introduction to Public Health</p>
 </div>
 
 <h2 id="service">Professional Service</h2>
